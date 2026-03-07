@@ -17,9 +17,9 @@
 *   Implementation of domain adversarial training: adversarial.py
 *   LoP module definition file : LoP.py
 *   CoP module definition file: Cop.py
-*   Pipeline of the LoP and CoP: Operation_LoP_CoP.py
-*   Mcd_PL model definition file: MaP.py
-*   Pipeline of the Mcd_PL : Operation_MaP.py
+*   Pipeline of the LoP and CoP: Operation_PAAL_PAAC.py
+*   Mcd_PL model definition file: PAA_M.py
+*   Pipeline of the Mcd_PL : Operation_PAAM.py
 *   Trained module in MaP (source domain: SEED,target domain: SEED_V): model.pth, ada_Classifity.pth and rms_Classifity.pth
 # Usage
-*   After modify setting (path, etc), just run the main function in the Operation_LoP_CoP.py or Operation_MaP.py
+*   Run the main function in the Operation_LoP_CoP.py or Operation_MaP.py
